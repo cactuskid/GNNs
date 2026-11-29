@@ -15,6 +15,12 @@ Use the Colab links below and run each notebook from the top. You can also downl
 | [LiDAR point clouds](output/jupyter-notebook/student-exercises-lidar.ipynb) | Build point-cloud graphs and train a point-level GNN. | [Open in Colab](https://colab.research.google.com/github/cactuskid/GNNs/blob/main/output/jupyter-notebook/student-exercises-lidar.ipynb) |
 | [Presentation graphics](output/jupyter-notebook/presentation-graphics.ipynb) | Generate graphics for presentations. | [Open in Colab](https://colab.research.google.com/github/cactuskid/GNNs/blob/main/output/jupyter-notebook/presentation-graphics.ipynb) |
 
+## Optional Miniforge environments
+
+Each notebook includes an optional Miniforge bootstrap. Set `USE_CONDA_ENV = True`, run the bootstrap, select its named `Python (gnn-...)` kernel in the notebook kernel picker, and rerun the setup cells to install that notebook's dependencies. The protein practical and solutions share one environment; the other notebooks use separate environments. The bootstrap stops before installing packages into the wrong kernel and does not overwrite existing Miniforge installations or delete environments.
+
+For the VS Code Colab extension, **Select Kernel → Colab → Auto Connect** uses the managed Colab kernel. Selecting a newly registered Conda kernel on managed Colab has not been verified and may not be offered. In that case keep `USE_CONDA_ENV = False` and use the existing Colab kernel; the dependency cells install into that kernel. Environments created on Colab are temporary and must be recreated after the runtime is deleted. On local Jupyter or VS Code, select the registered environment as a kernel before continuing.
+
 ## Colab resources and planning
 
 Colab can provide GPUs on its free tier, but availability and usage limits change with demand and your recent use. Google does not publish a reliable wait time: a GPU may be available immediately, after a wait, or not in time for a class. Choose **Runtime → Change runtime type → GPU** and connect; if one is unavailable, try again later or continue with a CPU. Start setup before the practical and have a CPU or local-machine fallback. Paid plans can improve access but do not guarantee a particular GPU. See the [Colab FAQ](https://research.google.com/colaboratory/faq.html#resource-limits).

@@ -1,0 +1,3 @@
+# Downloaded datasets and notebook checkpoints are recreated locally.
+output/jupyter-notebook/data/
+.ipynb_checkpoints/
