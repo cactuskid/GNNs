@@ -13,7 +13,6 @@ Use the Colab links below and run each notebook from the top. You can also downl
 | [Protein binding-site solutions](output/jupyter-notebook/protein-binding-solutions.ipynb) | Completed version of the protein practical. | [Open in Colab](https://colab.research.google.com/github/cactuskid/GNNs/blob/main/output/jupyter-notebook/protein-binding-solutions.ipynb) |
 | [Paris street networks](output/jupyter-notebook/student-exercises-map.ipynb) | Map road graphs and predict injury accident locations using road and traffic data. | [Open in Colab](https://colab.research.google.com/github/cactuskid/GNNs/blob/main/output/jupyter-notebook/student-exercises-map.ipynb) |
 | [LiDAR point clouds](output/jupyter-notebook/student-exercises-lidar.ipynb) | Build point-cloud graphs and train a point-level GNN. | [Open in Colab](https://colab.research.google.com/github/cactuskid/GNNs/blob/main/output/jupyter-notebook/student-exercises-lidar.ipynb) |
-| [Presentation graphics](output/jupyter-notebook/presentation-graphics.ipynb) | Generate graphics for presentations. | [Open in Colab](https://colab.research.google.com/github/cactuskid/GNNs/blob/main/output/jupyter-notebook/presentation-graphics.ipynb) |
 
 ## Miniforge setup
 
