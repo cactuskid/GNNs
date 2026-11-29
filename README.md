@@ -4,7 +4,7 @@ Hands-on notebooks introducing PyTorch Geometric and applying graph neural netwo
 
 ## Open in Google Colab
 
-Use the Colab links below and run each notebook from the top. This repository is private: you need access to the GitHub repository and may need to authorize Colab to access it. You can also download a notebook and open it in [Google Colab](https://colab.research.google.com/) via **File → Upload notebook**. Save a copy in Google Drive to keep your changes; Colab runtimes and downloaded data are temporary.
+Use the Colab links below and run each notebook from the top. You can also download a notebook and open it in [Google Colab](https://colab.research.google.com/) via **File → Upload notebook**. Save a copy in Google Drive to keep your changes; Colab runtimes and downloaded data are temporary.
 
 | Notebook | Topic | Open |
 | --- | --- | --- |
