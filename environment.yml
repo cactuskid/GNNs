@@ -1,0 +1,40 @@
+# Shared CPU environment for Linux x86-64. For GPU runtimes use the notebook setup.
+name: gnn-course
+channels:
+  - pyg
+  - pytorch
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - pip
+  - ipykernel
+  - pytorch=2.4.0
+  - cpuonly
+  - pytorch-cluster=1.6.3
+  - pytorch_geometric=2.7.0
+  - numpy>=2,<3
+  - matplotlib
+  - scipy
+  - requests
+  - networkx
+  - pandas
+  - pyproj
+  - scikit-learn
+  - tqdm
+  - plyfile
+  - biopython
+  - py3dmol
+  - biopandas
+  - looseversion=1.1.2
+  - rdkit>=2024.9.6
+  - fastavro
+  - freesasa
+  - goatools
+  - datacache
+  - progressbar33
+  - lxml
+  # These two packages are not available on the configured Conda channels.
+  - pip:
+      - proteinshake==0.3.16
+      - pepdata==1.2.2

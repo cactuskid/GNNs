@@ -15,11 +15,22 @@ Use the Colab links below and run each notebook from the top. You can also downl
 | [LiDAR point clouds](output/jupyter-notebook/student-exercises-lidar.ipynb) | Build point-cloud graphs and train a point-level GNN. | [Open in Colab](https://colab.research.google.com/github/cactuskid/GNNs/blob/main/output/jupyter-notebook/student-exercises-lidar.ipynb) |
 | [Presentation graphics](output/jupyter-notebook/presentation-graphics.ipynb) | Generate graphics for presentations. | [Open in Colab](https://colab.research.google.com/github/cactuskid/GNNs/blob/main/output/jupyter-notebook/presentation-graphics.ipynb) |
 
-## Optional Miniforge environments
+## Miniforge setup
 
-Each notebook includes an optional Miniforge bootstrap. Set `USE_CONDA_ENV = True`, run the bootstrap, select its named `Python (gnn-...)` kernel in the notebook kernel picker, and rerun the setup cells to install that notebook's dependencies. The protein practical and solutions share one environment; the other notebooks use separate environments. The bootstrap stops before installing packages into the wrong kernel and does not overwrite existing Miniforge installations or delete environments.
+Each notebook uses Miniforge and Mamba by default. Run its setup cell, select the named `Python (gnn-...)` kernel when prompted, and rerun the setup cells to install the dependencies. ProteinShake and PepData use pip inside the Mamba environment because they are unavailable in the configured Conda channels. Colab environments are temporary and must be recreated when the runtime is deleted.
 
-For the VS Code Colab extension, **Select Kernel → Colab → Auto Connect** uses the managed Colab kernel. Selecting a newly registered Conda kernel on managed Colab has not been verified and may not be offered. In that case keep `USE_CONDA_ENV = False` and use the existing Colab kernel; the dependency cells install into that kernel. Environments created on Colab are temporary and must be recreated after the runtime is deleted. On local Jupyter or VS Code, select the registered environment as a kernel before continuing.
+The Colab VS Code extension may not expose newly registered kernels on a managed runtime. If the named kernel is unavailable, use a local Jupyter or VS Code kernel. The notebook bootstrap does not change the running kernel automatically.
+
+### Create a shared environment yourself
+
+On Linux x86-64, students who prefer to manage their environment can use the included CPU configuration:
+
+```bash
+mamba env create -f environment.yml
+mamba run -n gnn-course python -m ipykernel install --user --name gnn-course --display-name "Python (gnn-course)"
+```
+
+Select **Python (gnn-course)** in the notebook kernel picker and set `USE_EXISTING_ENV = True` in its setup cell. The YAML includes dependencies for all notebooks. It uses CPU PyTorch; for NVIDIA GPU builds use the notebook's Miniforge setup. The LiDAR notebook's default Mamba GPU setup installs CUDA 12.1 packages and requires Linux x86-64.
 
 ## Colab resources and planning
 
