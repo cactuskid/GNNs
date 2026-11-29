@@ -17,9 +17,9 @@ Use the Colab links below and run each notebook from the top. You can also downl
 
 ## Miniforge setup
 
-Each notebook uses Miniforge and Mamba by default. Run its setup cell, select the named `Python (gnn-...)` kernel when prompted, and rerun the setup cells to install the dependencies. ProteinShake and PepData use pip inside the Mamba environment because they are unavailable in the configured Conda channels. Colab environments are temporary and must be recreated when the runtime is deleted.
+Each notebook uses Miniforge and Mamba by default. In Colab, run its setup cell first; Miniforge is connected to the managed Python runtime and the runtime restarts once. Rerun the setup cells after the restart, then continue through the notebook. There is no kernel to select in the Colab web interface. ProteinShake and PepData use pip inside the Mamba environment because they are unavailable in the configured Conda channels. Colab environments are temporary and must be recreated when the runtime is deleted.
 
-The Colab VS Code extension may not expose newly registered kernels on a managed runtime. If the named kernel is unavailable, use a local Jupyter or VS Code kernel. The notebook bootstrap does not change the running kernel automatically.
+For local Jupyter or VS Code, the setup creates a named environment and prompts you to select its kernel.
 
 ### Create a shared environment yourself
 
@@ -30,7 +30,7 @@ mamba env create -f environment.yml
 mamba run -n gnn-course python -m ipykernel install --user --name gnn-course --display-name "Python (gnn-course)"
 ```
 
-Select **Python (gnn-course)** in the notebook kernel picker and set `USE_EXISTING_ENV = True` in its setup cell. The YAML includes dependencies for all notebooks. It uses CPU PyTorch; for NVIDIA GPU builds use the notebook's Miniforge setup. The LiDAR notebook's default Mamba GPU setup installs CUDA 12.1 packages and requires Linux x86-64.
+Select **Python (gnn-course)** in the notebook kernel picker and set `USE_EXISTING_ENV = True` in its setup cell. The YAML includes dependencies for all notebooks. It uses CPU PyTorch; for NVIDIA GPU builds use the notebook's Miniforge setup. The local LiDAR notebook's default Mamba GPU setup installs CUDA 12.1 packages and requires Linux x86-64.
 
 ## Colab resources and planning
 
